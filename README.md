@@ -1,12 +1,23 @@
-# Heimdall
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/heimdall-dark.svg">
+    <img src="assets/heimdall.svg" alt="Heimdall logo" width="120">
+  </picture>
+</p>
 
-**An encrypted notepad for Windows and Linux. No signal. No trace.**
+<h1 align="center">Heimdall</h1>
+
+<p align="center"><b>An encrypted notepad for Windows and Linux. No signal. No trace.</b></p>
 
 Heimdall is as simple as Notepad: tabs, plain text, one note per tab. The
 difference is that everything you write is saved encrypted, in a single
 `.heim` file that only opens with your password (and, if you want, a USB
 key). It is made for the people who today keep passwords and sensitive notes
 in a `.txt` file.
+
+<p align="center">
+  <img src="docs/screenshots/app-windows-main.png" alt="A note with two masked secrets, shown as grey blocks" width="100%">
+</p>
 
 - **Strong encryption by default.** XChaCha20-Poly1305 with a key derived by
   Argon2id. There are no unsafe options to turn on by mistake.
@@ -19,6 +30,21 @@ in a `.txt` file.
 - **Offline.** Heimdall never connects to the internet. There is no
   account, no telemetry and no cloud.
 - **Open source** under GPL-3.0, so anyone can check how it works.
+
+<table>
+  <tr>
+    <th width="50%">Windows</th>
+    <th width="50%">Linux</th>
+  </tr>
+  <tr>
+    <td><img src="docs/screenshots/app-windows-code.png" alt="Code mode on Windows" width="100%"></td>
+    <td><img src="docs/screenshots/app-linux-code.png" alt="Code mode on Linux" width="100%"></td>
+  </tr>
+  <tr>
+    <td><img src="docs/screenshots/app-windows-settings.png" alt="Security settings on Windows" width="100%"></td>
+    <td><img src="docs/screenshots/app-linux-settings.png" alt="Security settings on Linux" width="100%"></td>
+  </tr>
+</table>
 
 ## Download
 
@@ -167,6 +193,10 @@ Linux:
 
 ## Getting started
 
+<p align="center">
+  <img src="docs/screenshots/app-windows-unlock.png" alt="The unlock screen" width="560">
+</p>
+
 1. Open Heimdall (from the Start menu, or `heimdall.exe`) and choose **Create vault**.
 2. Pick a security profile:
 
@@ -230,6 +260,25 @@ Everything works without a mouse. The full list is in *Settings → Shortcuts*.
 installer puts it on the PATH; from the zip, it is `heimdall.com`).
 It works on the notes of your normal vault, so anything you write there
 shows up in the app, and the other way round.
+
+<table>
+  <tr>
+    <th width="50%">Windows (PowerShell)</th>
+    <th width="50%">Linux</th>
+  </tr>
+  <tr>
+    <td><img src="docs/screenshots/terminal-windows-unlock.png" alt="Unlocking a vault in PowerShell" width="100%"></td>
+    <td><img src="docs/screenshots/terminal-linux-unlock.png" alt="Unlocking a vault in a Linux terminal" width="100%"></td>
+  </tr>
+  <tr>
+    <td><img src="docs/screenshots/terminal-windows-note.png" alt="A note with secrets in PowerShell" width="100%"></td>
+    <td><img src="docs/screenshots/terminal-linux-note.png" alt="A note with secrets in a Linux terminal" width="100%"></td>
+  </tr>
+  <tr>
+    <td><img src="docs/screenshots/terminal-windows-code.png" alt="Code mode in PowerShell" width="100%"></td>
+    <td><img src="docs/screenshots/terminal-linux-code.png" alt="Code mode in a Linux terminal" width="100%"></td>
+  </tr>
+</table>
 
 ```sh
 heimdall                 # unlock, list the notes, pick one by number or title
